@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    padding: 30px;
+    color: #333;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+}
+
+.social-list li {
+    margin: 20px;
+}
+
+.social-list a {
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+   
+        color: rgb(17, 12, 12);
+    padding: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    width: 400px;
+    margin: 0 auto;
+    transition: background-color 0.3s ease;
+}
+
+.social-list a:hover {
+    background: linear-gradient(to bottom right, #e992dc 0%, #c95cea 100%);}
